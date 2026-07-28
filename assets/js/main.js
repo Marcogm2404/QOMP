@@ -143,7 +143,7 @@
       "footer.hecho": "Made with scientific dedication",
       // Hero
       "hero.badge": "Condensed matter · Quantum materials",
-      "hero.h1": "Exploring matter from its atomic structure",
+      "hero.h1": "Exploring microscopic physics from gas- to solid-state phases: attosecond physics extended to condensed matter physics",
       "hero.p": "We are a research group devoted to understanding and designing the properties of solids: from semiconductors and nanomaterials to quantum materials with applications in energy, electronics and computing.",
       "hero.btn1": "View research lines",
       "hero.btn2": "Join the group",

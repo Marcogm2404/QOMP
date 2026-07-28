@@ -196,8 +196,8 @@ ul { margin: 0; }
   background-size: 34px 34px;
   mask-image: linear-gradient(180deg, rgba(0,0,0,0.9), transparent 80%);
 }
-.hero__inner { position: relative; padding-block: 96px; max-width: 780px; }
-.hero h1 { color: #fff; font-size: clamp(2.1rem, 5vw, 3.4rem); margin: 0 0 20px; }
+.hero__inner { position: relative; padding-block: 96px; max-width: 880px; }
+.hero h1 { color: #fff; font-size: clamp(1.65rem, 3.4vw, 2.5rem); line-height: 1.22; margin: 0 0 20px; text-wrap: balance; }
 .hero p { font-size: 1.15rem; color: var(--gris-300); max-width: 640px; margin: 0 0 32px; }
 .hero__acciones { display: flex; gap: 14px; flex-wrap: wrap; }
 .hero__badge {
