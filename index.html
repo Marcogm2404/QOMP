@@ -8,7 +8,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Spectral:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/styles.css?v=6">
+  <link rel="stylesheet" href="assets/css/styles.css?v=16">
+  <script>if (window.self !== window.top) { document.documentElement.classList.add("embebido"); }</script>
 </head>
 <body>
 
@@ -41,8 +42,9 @@
     <div class="hero__red"></div>
     <div class="contenedor hero__inner">
       <span class="hero__badge"><span class="punto"></span> <span data-i18n="hero.badge">Materia condensada · Materiales cuánticos</span></span>
-      <h1 data-i18n="hero.h1">Explorando la física microscópica desde la fase gaseosa hasta el estado sólido: la física de attosegundos extendida a la materia condensada</h1>
-      <p data-i18n="hero.p">Somos un grupo de investigación dedicado a comprender y diseñar las propiedades de los sólidos: desde semiconductores y nanomateriales hasta materiales cuánticos con aplicaciones en energía, electrónica y computación.</p>
+      <h1 data-i18n="hero.h1">De los attosegundos a la materia cuántica: explorando la física ultrarrápida de la materia condensada</h1>
+      <p data-i18n="hero.p" style="margin-bottom:14px;"><strong>QOMP — Quantum Optics and Condensed Matter Physics</strong> es un grupo de investigación dirigido por el <strong>Prof. Dr. Alexis Chacón</strong> en la Universidad de Panamá.</p>
+      <p data-i18n="hero.p2">Nuestro trabajo se centra en el estudio teórico de la <strong>dinámica ultrarrápida y la espectroscopía de la materia</strong>, tanto en fase gaseosa como en estado sólido, combinando conceptos y herramientas de la <strong>física de attosegundos, la óptica cuántica y la física de la materia condensada</strong>.</p>
       <div class="hero__acciones">
         <a class="btn btn--primario" href="lineas.html" data-i18n="hero.btn1">Ver líneas de investigación</a>
         <a class="btn btn--fantasma" href="contacto.html" data-i18n="hero.btn2">Únete al grupo</a>
@@ -56,16 +58,40 @@
     <div class="contenedor">
       <div class="rejilla rejilla--2" style="align-items:center; gap:48px;">
         <figure class="director__foto reveal">
-          <img src="assets/img/AChacon2014_01.jpg" alt="Dr. Alexis Chacón">
-          <figcaption>Dr. Alexis Chacón<span class="director__cargo" data-i18n="director.cargo">Director del grupo QOMP · Universidad de Panamá</span></figcaption>
+          <img src="assets/img/AChacon2014_01.jpg" alt="Prof. Dr. Alexis Chacón">
+          <figcaption>Prof. Dr. Alexis Chacón<span class="director__cargo" data-i18n="director.cargo">Director del grupo QOMP · Universidad de Panamá</span></figcaption>
         </figure>
         <div class="reveal">
-          <span class="eyebrow" data-i18n="director.eyebrow">Dirección del grupo</span>
-          <h2 class="seccion__titulo" data-i18n="director.titulo">Liderando la investigación en óptica cuántica y materia condensada</h2>
-          <p class="seccion__intro" style="max-width:none;" data-i18n="director.p1">El grupo Quantum Optics and Condensed Matter Physics (QOMP) es dirigido por el Dr. Alexis Chacón. Desde la Universidad de Panamá impulsamos la investigación teórica y computacional sobre la interacción entre la luz y la materia, la física de la materia condensada y los materiales cuánticos, formando a la próxima generación de científicas y científicos del país.</p>
-          <p style="color:var(--gris-700);" data-i18n="director.p2">Nuestro trabajo combina la física fundamental con métodos computacionales de vanguardia para comprender —y diseñar— cómo se comportan la luz y la materia a escala cuántica.</p>
+          <span class="eyebrow" data-i18n="director.eyebrow">Nuestra ciencia</span>
+          <h2 class="seccion__titulo" style="font-size:clamp(1.45rem, 2.6vw, 2rem);" data-i18n="director.titulo">¿Qué queremos comprender?</h2>
+          <p class="seccion__intro" style="max-width:none;" data-i18n="director.p1">Nuestro objetivo científico es comprender y controlar la <strong>dinámica de electrones y huecos</strong> cuando la materia interactúa con pulsos láser ultracortos, desde el régimen de los terahercios (THz) hasta frecuencias ópticas.</p>
+          <p style="color:var(--gris-700);" data-i18n="director.p2">Estudiamos cómo estas interacciones permiten acceder a las propiedades de la <strong>estructura electrónica y la geometría cuántica</strong> de semiconductores y materiales cuánticos, incluyendo <strong>aislantes topológicos, semimetales de Weyl, materiales bidimensionales y dicalcogenuros de metales de transición (TMDs)</strong>.</p>
         </div>
       </div>
+    </div>
+  </section>
+
+  <!-- ======================= PREGUNTAS QUE NOS MOTIVAN ======================= -->
+  <section class="seccion seccion--alt" id="preguntas">
+    <div class="contenedor">
+      <div class="centro">
+        <span class="eyebrow" data-i18n="preg.eyebrow">Identidad científica</span>
+        <h2 class="seccion__titulo" data-i18n="preg.titulo">Las preguntas que nos motivan</h2>
+      </div>
+      <div class="preguntas">
+        <p class="pregunta reveal" data-i18n="preg.q1">¿Cómo se comporta la materia y cómo podemos controlarla en escalas de tiempo ultrarrápidas, desde femtosegundos (10⁻¹⁵ s) hasta attosegundos (10⁻¹⁸ s)?</p>
+        <p class="pregunta reveal" data-i18n="preg.q2">¿Podemos utilizar pulsos de luz ultracortos para observar, controlar y reconstruir las propiedades electrónicas y topológicas de los materiales cuánticos?</p>
+      </div>
+      <ul class="cadena reveal">
+        <li data-i18n="preg.c1">Luz ultrarrápida</li>
+        <li class="cadena__flecha" aria-hidden="true">→</li>
+        <li data-i18n="preg.c2">Dinámica electrónica</li>
+        <li class="cadena__flecha" aria-hidden="true">→</li>
+        <li data-i18n="preg.c3">Respuesta óptica</li>
+        <li class="cadena__flecha" aria-hidden="true">→</li>
+        <li data-i18n="preg.c4">Estructura electrónica y topología</li>
+      </ul>
+      <p class="pregunta pregunta--final reveal" data-i18n="preg.final">¿Puede la luz ultrarrápida revelar y controlar la topología de la materia cuántica?</p>
     </div>
   </section>
 
@@ -103,29 +129,32 @@
       <div class="centro">
         <span class="eyebrow" data-i18n="mvv.eyebrow">Nuestra identidad</span>
         <h2 class="seccion__titulo" data-i18n="mvv.titulo">Misión, visión y valores</h2>
-        <p class="seccion__intro" data-i18n="mvv.intro">Los principios que orientan nuestra investigación y nuestra forma de trabajar.</p>
+        <p class="seccion__intro" data-i18n="mvv.intro">Somos un grupo pequeño, pero altamente motivado a abordar proyectos ambiciosos en la física del mundo microscópico: la física cuántica aplicada a los fenómenos ópticos y a la materia condensada, de los sólidos a los semiconductores.</p>
       </div>
       <div class="mvv" style="margin-top:44px;">
         <div class="mvv__item reveal">
           <div class="tarjeta__icono">🎯</div>
           <h3 data-i18n="mvv.mision.h">Misión</h3>
-          <p style="color:var(--gris-700);" data-i18n="mvv.mision.p">Generar conocimiento científico de frontera sobre las propiedades de los sólidos y formar talento de excelencia, transfiriendo nuestros hallazgos a la sociedad mediante materiales y tecnologías innovadoras.</p>
+          <p style="color:var(--gris-700);" data-i18n="mvv.mision.p">Estudiar, controlar y caracterizar materiales cuánticos con las herramientas de la física de attosegundos, y proponer nuevos materiales de este tipo: aquellos que exhiben el efecto Hall cuántico, el Hall cuántico de espín o el Hall anómalo cuántico, entre otros. Nos interesan la dinámica ultrarrápida de electrones y la generación de armónicos de alto orden en dicalcogenuros de metales de transición (MoS₂, WSe₂), aislantes topológicos (Bi₂Se₃), grafeno, semimetales de Dirac, de Weyl y multi-Weyl, redes Kagome y materiales con fuerte acoplamiento espín-órbita, impulsados por láseres de terahercios e infrarrojo medio.</p>
         </div>
         <div class="mvv__item reveal">
           <div class="tarjeta__icono">🔭</div>
           <h3 data-i18n="mvv.vision.h">Visión</h3>
-          <p style="color:var(--gris-700);" data-i18n="mvv.vision.p">Ser un grupo de referencia internacional en física de la materia condensada, reconocido por la calidad de su ciencia, su impacto tecnológico y su compromiso con una investigación abierta e inclusiva.</p>
+          <p style="color:var(--gris-700);" data-i18n="mvv.vision.p">Promover la física de attosegundos como herramienta para el estudio de los materiales cuánticos y, en general, de la materia condensada: predecir nuevos materiales, controlar ópticamente las transiciones de fase conductor–aislante y manipular corrientes de espín, entre otros objetivos.</p>
         </div>
         <div class="mvv__item reveal">
           <div class="tarjeta__icono">💎</div>
           <h3 data-i18n="mvv.valores.h">Valores</h3>
-          <ul class="valores">
-            <li data-i18n="mvv.v1">Rigor científico e integridad</li>
-            <li data-i18n="mvv.v2">Curiosidad y pensamiento crítico</li>
-            <li data-i18n="mvv.v3">Colaboración y trabajo en equipo</li>
-            <li data-i18n="mvv.v4">Ciencia abierta y reproducible</li>
-            <li data-i18n="mvv.v5">Diversidad, equidad e inclusión</li>
-            <li data-i18n="mvv.v6">Formación de nuevas generaciones</li>
+          <ul class="valores" style="grid-template-columns:repeat(2,1fr);">
+            <li data-i18n="mvv.v1">Respeto</li>
+            <li data-i18n="mvv.v2">Responsabilidad</li>
+            <li data-i18n="mvv.v3">Compromiso</li>
+            <li data-i18n="mvv.v4">Equidad</li>
+            <li data-i18n="mvv.v5">Excelencia</li>
+            <li data-i18n="mvv.v6">Integridad</li>
+            <li data-i18n="mvv.v7">Laboriosidad</li>
+            <li data-i18n="mvv.v8">Tolerancia</li>
+            <li data-i18n="mvv.v9">Transparencia</li>
           </ul>
         </div>
       </div>
@@ -188,7 +217,7 @@
         <div>
           <h4 data-i18n="nav.contacto">Contacto</h4>
           <ul>
-            <li><a href="mailto:contacto@ejemplo.edu">contacto@ejemplo.edu</a></li>
+            <li><a href="mailto:qomp.up@gmail.com">qomp.up@gmail.com</a></li>
             <li><a href="noticias.html" data-i18n="nav.noticias">Noticias</a></li>
             <li><a href="contacto.html" data-i18n="footer.formulario">Formulario</a></li>
           </ul>
@@ -201,6 +230,6 @@
     </div>
   </footer>
 
-  <script src="assets/js/main.js?v=6"></script>
+  <script src="assets/js/main.js?v=20"></script>
 </body>
 </html>
